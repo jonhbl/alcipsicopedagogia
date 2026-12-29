@@ -156,6 +156,9 @@ a { color: var(--color-teal-text); text-underline-offset: .2em; }
 address { font-style: normal; }
 address strong { display: block; font: 600 1.35rem/1.35 var(--font-serif); color: var(--color-navy); }
 
+.arrive { background: var(--color-surface); }
+.map { display: block; width: 100%; height: clamp(340px, 40vw, 480px); margin-top: 14px; border: 0; border-radius: var(--radius-lg); background: var(--color-tint-navy); }
+
 /* Sobre */
 .about { background: var(--color-surface); }
 .about .wrap { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(32px, 6vw, 88px); align-items: center; }
