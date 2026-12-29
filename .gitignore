@@ -1,0 +1,6 @@
+# Originais da marca e da foto: ficam só no computador
+marca/
+
+# Arquivos locais
+.claude/
+.DS_Store
